@@ -1,3 +1,10 @@
+## 2018-05-04
+## Vad har jag gjort?
+idag har jag fått min skiss godkännd trots att jag redan har börjat på min sida lite. Denna gånger har det vart lite segt och jag har inte fårr så mycket gjort då jag inte hittar en lösning på ett gridsystem i drop down menyn.
+## Vad har jag lärt mig?
+jag har inte lärt mig så mycket idag.
+## vad ska jag göra nästa gång? 
+nästa gång ska jag implementera staisis på min kod.
 ## 2018-04-27
 ## Vad har jag gjort?
 Idag har jag börjat på min sida, jag har också sedan innan photoshopat några bilder för olika sidor, tex gjorde jag en bakgrunds bild för desktop och en för mobile. Jag har även fixat java script på sidan så att det finns en drop down menu högst up som aktiveras när jag trycker på en knapp.
