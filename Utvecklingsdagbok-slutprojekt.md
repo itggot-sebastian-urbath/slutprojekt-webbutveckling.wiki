@@ -1,3 +1,11 @@
+## 2018-05-18
+## vad har jag gjort?
+Idag har jag lagt till sidan about och gjort några små justeringar.
+## Vad har jag lärt mig ?
+Jag har inte lärt mig speciellt mycket men jag har kollat upp igen hur man läknar html dokument med a href eftersom jag hade glömt detta.
+## Vad ska jag göra nästa gång?
+nästa gång ska jag fortsätta men about sidan och även lägga till en till sida som ska heta galleri och lägga till några bilder till denna för att visa vad sidan går ut på. 
+
 ## 2018-05-04
 ## Vad har jag gjort?
 idag har jag fått min skiss godkännd trots att jag redan har börjat på min sida lite. Denna gånger har det vart lite segt och jag har inte fårr så mycket gjort då jag inte hittar en lösning på ett gridsystem i drop down menyn.
