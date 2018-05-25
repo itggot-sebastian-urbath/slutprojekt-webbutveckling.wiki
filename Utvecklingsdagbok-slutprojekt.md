@@ -1,3 +1,11 @@
+## 2018-05-25
+## Vad har jag gjort?
+Idag har jag fixat min nav så att man kan klicka och komma in på andra sidor, jag har även implementerat stais i sidan. har gjort i ordning layouten för about och gallery.
+## Vad har jag lärt mig?
+Jag har lärt mig stasis och fräschat upp kunskaperna i almänhet.
+## Vad ska jag göra nästa gång?
+Nästa mål är att lämna in ikväll med bilder i gallerit och en snygg mobilanpassning.
+
 ## 2018-05-18
 ## vad har jag gjort?
 Idag har jag lagt till sidan about och gjort några små justeringar.
